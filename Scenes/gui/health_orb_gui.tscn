@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://dxx28yylye0dd"]
+
+[ext_resource type="Texture2D" uid="uid://xxvwc3cfbj1x" path="res://Assets/UI/Health.png" id="1_6dapx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ms3k"]
+atlas = ExtResource("1_6dapx")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7y8t8"]
+atlas = ExtResource("1_6dapx")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0qkug"]
+atlas = ExtResource("1_6dapx")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4eyiv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ms3k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7y8t8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0qkug")
+}],
+"loop": true,
+"name": &"health icon",
+"speed": 3.0
+}]
+
+[node name="health orb gui" type="Panel"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(18, 18)
+offset_right = 18.0
+offset_bottom = 18.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(9, 9)
+sprite_frames = SubResource("SpriteFrames_4eyiv")
+animation = &"health icon"
+frame_progress = 0.7148188

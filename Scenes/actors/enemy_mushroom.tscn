@@ -1,0 +1,251 @@
+[gd_scene load_steps=37 format=3 uid="uid://b2ajyf7iqfnp2"]
+
+[ext_resource type="Texture2D" uid="uid://ba31sgn7wa6yt" path="res://Assets/Actors/Enemies/Mushroom/Attack.png" id="1_lanlw"]
+[ext_resource type="Texture2D" uid="uid://bk3rm12rjljbn" path="res://Assets/Actors/Enemies/Mushroom/Death.png" id="2_2fhkd"]
+[ext_resource type="Texture2D" uid="uid://bbn2t78wpwtqv" path="res://Assets/Actors/Enemies/Mushroom/Take Hit.png" id="3_8d8xx"]
+[ext_resource type="Texture2D" uid="uid://c88mq2urhoyho" path="res://Assets/Actors/Enemies/Mushroom/Idle.png" id="4_jiqf2"]
+[ext_resource type="Texture2D" uid="uid://dmmelxubciiw5" path="res://Assets/Actors/Enemies/Mushroom/Run.png" id="5_4sx3y"]
+[ext_resource type="Script" uid="uid://bmei74k3wdpm" path="res://Scripts/enemies/enemy_mushroom.gd" id="6_avnnd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sg0je"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tmb7s"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_htndt"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jutr6"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fhkd"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(600, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8d8xx"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(750, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jiqf2"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(900, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4sx3y"]
+atlas = ExtResource("1_lanlw")
+region = Rect2(1050, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jw0i1"]
+atlas = ExtResource("2_2fhkd")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0h7n0"]
+atlas = ExtResource("2_2fhkd")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vlkf"]
+atlas = ExtResource("2_2fhkd")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4kg1o"]
+atlas = ExtResource("2_2fhkd")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3nbh"]
+atlas = ExtResource("3_8d8xx")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kqbg5"]
+atlas = ExtResource("3_8d8xx")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uai6e"]
+atlas = ExtResource("3_8d8xx")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_in1kq"]
+atlas = ExtResource("3_8d8xx")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uu5kx"]
+atlas = ExtResource("4_jiqf2")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7f4r"]
+atlas = ExtResource("4_jiqf2")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgfp3"]
+atlas = ExtResource("4_jiqf2")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evf2v"]
+atlas = ExtResource("4_jiqf2")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30iht"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mctjb"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rlxy"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m43t0"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4aef"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(600, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03v16"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(750, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cr7kj"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(900, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7frxl"]
+atlas = ExtResource("5_4sx3y")
+region = Rect2(1050, 0, 150, 150)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_avnnd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sg0je")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tmb7s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_htndt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jutr6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fhkd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8d8xx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jiqf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4sx3y")
+}],
+"loop": true,
+"name": &"mushroom attack-slap",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jw0i1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0h7n0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vlkf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4kg1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vlkf")
+}],
+"loop": false,
+"name": &"mushroom death",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3nbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kqbg5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uai6e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_in1kq")
+}],
+"loop": true,
+"name": &"mushroom get hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uu5kx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7f4r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgfp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_evf2v")
+}],
+"loop": true,
+"name": &"mushroom idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30iht")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mctjb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rlxy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m43t0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4aef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03v16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cr7kj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7frxl")
+}],
+"loop": true,
+"name": &"mushroom run",
+"speed": 6.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lanlw"]
+radius = 11.0
+height = 36.0
+
+[node name="enemy mushroom" type="CharacterBody2D"]
+script = ExtResource("6_avnnd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_avnnd")
+animation = &"mushroom run"
+frame_progress = 0.61344177
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 9)
+shape = SubResource("CapsuleShape2D_lanlw")

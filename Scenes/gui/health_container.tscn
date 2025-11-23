@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://cfeghamnslsjh"]
+
+[ext_resource type="PackedScene" uid="uid://dxx28yylye0dd" path="res://Scenes/gui/health_orb_gui.tscn" id="1_sriv3"]
+
+[node name="HealtContainer" type="HBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 2
+
+[node name="health orb gui" parent="." instance=ExtResource("1_sriv3")]
+layout_mode = 2
+
+[node name="health orb gui2" parent="." instance=ExtResource("1_sriv3")]
+layout_mode = 2
+
+[node name="health orb gui3" parent="." instance=ExtResource("1_sriv3")]
+layout_mode = 2
+
+[node name="health orb gui4" parent="." instance=ExtResource("1_sriv3")]
+layout_mode = 2
